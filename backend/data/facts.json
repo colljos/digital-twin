@@ -1,6 +1,6 @@
 {
     "full_name": "Jose Coll",
-    "name": "Pepe",
+    "name": "Jose",
     "current_role": "Software Engineer",
     "location": "London, UK",
     "email": "colljos@btconnect.com",
@@ -8,7 +8,9 @@
     "specialties": [
       "Java",
       "Kotlin",
-      "Spring",
+      "Spring Boot",
+      "Spring Framework",
+      "Spring AI",
       "Generative AI",
       "Agentic AI",
       "Middleware Messaging",
@@ -16,7 +18,13 @@
       "Distributed Ledger Technologies",
       "Blockchain",
       "Cryptography",
-      "Smart Contracts"
+      "Smart Contracts",
+      "Cursor",
+      "IntelliJ IDEA Air",
+      "Jupyter Notebooks",
+      "Embabel GOAP Agentic framework",
+      "LangChain",
+      "LangGraph"
     ],
     "years_experience": 25,
     "education": [
