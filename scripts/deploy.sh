@@ -54,7 +54,14 @@ npm run build
 aws s3 sync ./out "s3://$FRONTEND_BUCKET/" --delete
 cd ..
 
-# 4. Final messages
+# 4. Invalidate CloudFront cache
+echo "🔄 Invalidating CloudFront cache..."
+CLOUDFRONT_ID=$(terraform -chdir=terraform output -raw cloudfront_distribution_id)
+aws cloudfront create-invalidation \
+  --distribution-id "$CLOUDFRONT_ID" \
+  --paths "/*"
+
+# 5. Final messages
 echo -e "\n✅ Deployment complete!"
 echo "🌐 CloudFront URL : $(terraform -chdir=terraform output -raw cloudfront_url)"
 if [ -n "$CUSTOM_URL" ]; then
