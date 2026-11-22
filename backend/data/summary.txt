@@ -30,3 +30,33 @@ CERTIFICATIONS
 • AWS Certified Solutions Architect Associate Course (Jan 24)
 • Docker & Kubernetes: The Practical Guide (Feb 24)
 • Master Ethereum & Solidity Programming (Feb 22)
+
+AWS and CI/CD SKILLS
+
+Modern DevOps Practices
+1. Infrastructure as Code using Terraform
+2. CI/CD pipelines
+3. Multi-environment management
+4. Automated testing and deployment
+
+AWS Services
+1. Serverless computing (Lambda)
+2. API management (API Gateway)
+3. Static hosting (S3, CloudFront)
+4. AI services (Bedrock)
+5. State management (S3, DynamoDB)
+6. Observability (CloudWatch)
+7. Billing and Cost Management (Resources Explorer)
+8. Route 53 and Domain Name registration
+
+Security Best Practices
+1. OIDC authentication
+2. IAM roles and policies
+3. Secrets management
+4. Least privilege access
+
+Professional Development Workflow
+1. Version control with Git / GitHub
+2. Pull request workflows
+3. Automated deployments using GitHub actions
+4. Infrastructure cleanup
