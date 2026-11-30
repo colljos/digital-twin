@@ -50,7 +50,7 @@ echo "📝 Setting API URL for production..."
 echo "NEXT_PUBLIC_API_URL=$API_URL" > .env.production
 
 npm install
-npm run build
+NEXT_PUBLIC_API_URL="$API_URL" npm run build
 aws s3 sync ./out "s3://$FRONTEND_BUCKET/" --delete
 cd ..
 
