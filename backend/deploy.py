@@ -42,7 +42,13 @@ def main():
 
     # Copy application files
     print("Copying application files...")
-    for file in ["server.py", "lambda_handler.py", "context.py", "resources.py"]:
+    for file in [
+        "server.py",
+        "lambda_handler.py",
+        "context.py",
+        "resources.py",
+        "plain_text.py",
+    ]:
         if os.path.exists(file):
             shutil.copy2(file, "lambda-package/")
     
