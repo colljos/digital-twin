@@ -1,0 +1,207 @@
+
+Career break for Professional Development
+Jan 2026 – 
+•	Actively exploring AI & LLMs agents, tools and frameworks with dual purpose:
+- integrate into business products and workflows.
+- enhance productivity and quality of software delivery.
+
+Skills and achievements over the year:
+1. Completed 3 AI training courses (see below) covering a wide range of topics from core engineering and agentic systems to production system deployment on Cloud infrastructure
+2. Completed Hands-on Capstone projects associated with above.
+   Tooling: Cursor, Jupyter Notebooks and Colab (cloud deployment environment) using Python.
+3. Obtained hands-on experience of AI-specific coding tools and environments:
+   IntelliJ IDEA AIR (2026.3)
+   Cursor
+   To a lesser degree I have experimented with Claude Code
+4. Technical understanding and usage of Embabel Agentic AI Framework, to include:
+   - working with sample demonstrator applications: Tripper
+   - converting a Capstone Project (Autonomous Traders) from the LLM Core Engineering training course
+5. Listened to some Keynote AI Presentations from conferences around the world, covering subjects such as:
+
+AI Training
+1. AI Engineeer Core: LLM Engineering, RAG, QLoRA, Agents
+    - 8 weeks, 33.5 hours lectures
+    - Week 1: Ollama, Open Source models, Cursor IDE, uv, OpenAI, Jupyter Notebooks, Chat Completions API, Frontier Models (GPT, Calude, Gemini, Grok), Open Source models (LLaMA, Mistral, DeepSeek, Ollama), OpenAPI Python client, Agentic AI, Transformers, Parameters, Tokens, Tokenization, Context windows, API codes, Token limits
+    - Week 2: LangChain vs Lite LLM, GPT5 models, OpenRouter, Gradio UI, GPT and Claude streaming, system prompts, multi-shot prompting, RAG, SQLite, Multi-modal (DALL-E 4, text-to-speech, gradio bloc)
+    - Week 3: Hugging Face platform (models, datasets, spaces, libraries), Google Colab, Stable diffusion / FLUX, HF pipelines, Tokenizers, transformers, quantization, neural networks, PyTorch Model architecture, Token Embeddings, Decoder layers, Whisper (audio)
+    - Week 4: Model selection, strategy and basics; Chincilla scaling law; AI Model Benchmarks (GPQA, MMLU-Pro, HLE), data contamination and overfitting, AI leaderboards (Vellum, SEAL, LiveBench), model evaluation 
+    - Week 5: RAG fundamentals, vector embeddings and encoder LLMs, vector data stores/databases (OpenAI, BERT, Chroma, FAISS), LangChain, RAG pipeline, Python modules, LLM as a judge, structured outputs, chunking strategies and embedding models; pre-processing, re-ranking and Evals; chunking, encoders & query rewriting, query expansion, graphRAG
+    - Week 6: training, datasets and generalization; curating datasets; Amazon data; NumPy weighted sampling; 5 step AI process & productionizing with MLOps; data pre-processing with LLMs and Groq Batch Mode; traditional ML & XGBoost; baseline models and Linear Regression NLP; Random forest; Neural network with PyTorch; supervised fine-tuning; 
+
+AI Engineering in 9 concepts:
+1. Context Engineering: curate the input
+2. Embeddings: vectorize meaning
+3. RAG: retrieve first
+4. Tool calling: model asks to act
+5. MCP: plug in any tool
+6. Agents: loop until done 
+7. Guardrails: validate in and out 
+8. Evals: test every change 
+9. Observability: see every step 
+
+FINCA International (representing Ikigai Digital)					
+Remote
+Jan – Dec 2025
+Contract - Senior Kotlin Developer 					
+	Building new digital banking solution using micro-services following DDD/Hexagonal architecture.
+	Sub domain: Customer onboarding, lifecycle services (KYC, credit checking), document management 
+	Tech stack: Kotlin 2.0 (JDK 21), Spring Boot, Google RPC/PBs, Temporal, AWS, Kafka, Postgres, 
+	Tooling: IntelliJ, Github, Gradle, Docker/Kubernetes, Terraform, ArgoCD, Flyway
+
+R3 Limited 										
+Remote
+Jan 2023 – Dec 2024
+Contract - Senior Kotlin Developer (Corda 4 Platform Engineering)				
+	Build-out of new features in Corda 4.11 for Two Phase Finality and Ledger Recovery using Kotlin. 
+Including performance testing, documentation and QA.
+	Tech stack: Kotlin 1.2/1.9 (JDK 8, 11, 17), JPA, Apache Artemis, Quasar, Bouncy Castle, 
+	Tooling: IntelliJ, Docker, Kubernetes, Cloud (Azure), Jenkins/Terraform/Ansible, Gradle
+
+Stack: Kotlin (1.2–1.9), JDK 17, Artemis, Quasar, Bouncy Castle, Kubernetes, Azure
+•	Ledger Finality & Recovery: Architected and built critical Corda 4.11 platform features for Two-Phase Finality and Ledger Recovery, resolving state divergence risks across multi-party distributed nodes.
+•	Performance Optimization: Directed rigorous performance testing and memory tuning under high throughput, ensuring backward compatibility across production enterprise clients.
+
+NYDIG 	(representing 11:FS)								
+Remote
+Mar 2022 – Dec 2022
+Contract – Senior Kotlin Developer (Crypto)
+	Build-out of new features on platform offering a Bitcoin payroll and savings plan.
+	Architecture: Cloud-based (AWS), Micronaut micro-services, CQRS and Event Sourcing with Kafka 
+	Tech stack: Kotlin 1.6, Micronaut 3.7.4, RabbitMQ, Debezium CDC, PostgreSQL, Redis, Temporal, Gradle, Jenkins, AWS (Secrets Manager, IDP: user and identity management, S3, SQS)
+	Integration with 3rd party service providers for Payroll, Banking, Fraud Detection, KYC, Payments
+
+Stack: Kotlin 1.6, Micronaut, Kafka, Debezium CDC, Temporal, PostgreSQL, Redis, AWS
+•	Bitcoin Payroll Platform: Engineered cloud-native event-sourced microservices for a high-volume Bitcoin payroll and savings service, using CQRS and Debezium Change Data Capture (CDC).
+•	Integration Layer: Built real-time third-party integration pipelines for payroll providers, fraud detection, identity verification (KYC), and payment processors.
+
+Coadjute Limited 									
+Remote
+Sep 2020 – July 2021
+Head of Engineering / DLT Corda developer
+	Engineering Leadership: Hired and built the core engineering and QA organization from zero, establishing CI/CD pipelines, Agile/Scrum standards, and security governance for a PropTech DLT startup.
+	Platform Architecture & Delivery: Led the design of the Open API / REST gateway layer for early ecosystem adopters before stepping into 100% hands-on Kotlin coding to deliver the core Corda DLT settlement layer.
+	Defined engineering standards, CI/CD practices and tooling; led API/sandbox delivery before returning to full-time Kotlin implementation of the core DLT platform.
+	Stack: Corda Enterprise 4.7, Kotlin, Spring Boot, OpenAPI 3.0, PostgreSQL, Apigee, OAuth 2.0
+
+Stack: Corda Enterprise 4.7, Kotlin, Spring Boot, OpenAPI 3.0, PostgreSQL, Apigee, OAuth 2.0
+
+•	Engineering Leadership: Hired and built the core engineering and QA organization from zero, establishing CI/CD pipelines, Agile/Scrum standards, and security governance for a PropTech DLT startup.
+•	Platform Architecture & Delivery: Led the design of the Open API / REST gateway layer for early ecosystem adopters before stepping into 100% hands-on Kotlin coding to deliver the core Corda DLT settlement layer.
+•	Defined engineering standards, CI/CD practices and tooling; led API/sandbox delivery before returning to full-time Kotlin implementation of the core DLT platform.
+
+R3 Limited 										
+London
+Sep 2016 – Sept 2020
+Senior Kotlin Developer / Technical Team Lead (Platform Engineering)			
+	Core Corda Platform Engineering: Founding platform engineer behind the Corda DLT framework from initial prototype to Open Source distribution (v1.0) and Enterprise v4.x commercial releases.
+	Vault & Query Architecture: Authored core Vault infrastructure including coin selection algorithms, soft-locking primitives, and database query abstraction layers.
+	Platform Migration & Quality: Led the architectural migration of the entire Corda codebase from Java 8 to Java 11. Designed and implemented the CRAFT black-box automated testing framework as QA Technical Lead.
+	Established a design-review process, BDD/Cucumber-based QA automation and structured software-release management within Corda platform engineering.
+	Design and implementation of a Corda black box testing framework called CRAFT.
+	Responsible for migrating Corda codebase (both OS and Enterprise) from Java 8 to Java 11
+	Speaker at original Corda Developers conference, and active community participation (meetups).
+	Contributor and reviewer of Corda Technical White Paper (original and 2019 update).
+	Stack: Kotlin (1.1–1.3), Java 8/11, JPA/Hibernate, Quasar, MQ, BDD/Cucumber, Bouncy Castle
+	Tooling: IntelliJ, Docker, Kubernetes, Cloud (Azure), TeamCity, Terraform/Ansible, Gradle
+
+Stack: Kotlin (1.1–1.3), Java 8/11, JPA/Hibernate, Quasar Fibers, Artemis MQ, Cryptography (Bouncy Castle)
+•	Core Corda Platform Engineering: Founding platform engineer behind the Corda DLT framework from initial prototype to Open Source distribution (v1.0) and Enterprise v4.x commercial releases.
+•	Vault & Query Architecture: Authored core Vault infrastructure including coin selection algorithms, soft-locking primitives, and database query abstraction layers.
+•	Platform Migration & Quality: Led the architectural migration of the entire Corda codebase from Java 8 to Java 11. Designed and implemented the CRAFT black-box automated testing framework as QA Technical Lead.
+•	Established a design-review process, BDD/Cucumber-based QA automation and structured software-release management within Corda platform engineering.
+•	Took technical responsibility for migrating Corda Open Source and Enterprise codebases from Java 8 to Java 11.
+•	Contributed to and reviewed the Corda Technical White Paper; presented platform engineering concepts at the inaugural Corda Developers conference.
+
+Iprova Sarl 
+Sep 2014 - Jun 2015									
+Switzerland
+Senior Consultant: Technical Architect / Team Lead 
+	Start-up delivering big data driven disruptive product offering for predictive Inventive Insights using Semantic Analysis (OWL ontology definition, SOLR search, Mallet natural language processing).
+	Performed full architectural review and defined 3 stage improvement plan: Stabilise, Simplify, Scale
+	Implemented SCRUM processes and tools (Atlassian CI), and leading dev team in ScrumMaster role.
+
+•	Big Data & Natural Language Processing: Led architectural stabilization of a predictive invention generation platform utilizing Semantic Analysis (OWL ontology, SOLR, Mallet NLP). Defined a 3-stage plan: Stabilize, Simplify, Scale.
+
+HSBC CIBM (Consultant)
+Oct 13 – Jun 14		FX eCommerce IT						
+London
+Senior Consultant: Technical Lead / Senior Developer 
+	Extension of FX "Evolve" platform to support post-trade EMIR regulatory reporting for all derivative products across Equities, FX, FI, Credit and Commodities.
+	Responsible for Java server-side design, development and integration with back-end Global Data Repository. 
+
+•	Regulatory Reporting Infrastructure: Extended HSBC's "Evolve" FX trading platform to support post-trade EMIR regulatory compliance across Equities, FX, Fixed Income, and Commodities derivatives integration.
+
+J.P. Morgan (Consultant)
+Aug 12 – Sep 13 	Fixed Income E-Trading					
+London
+Senior Consultant: Technical Architect / Developer 
+	Architecture, Design and Implementation of Real-Time Credit and Certainty of Clearing  Limit Availability checking for ECN traded Interest Rate and Credit Derivatives. 
+	Technology stack combined: Server-Side Java, Caching, Spring, Messaging (JMS/MQ), FIX Connectivity, and ION MarketView 
+	Integration with ECN's and Clearing Hubs (TradeWeb, Triana) combining FIX and FpML
+ 
+Senior Technical Architect / Developer (Fixed Income) — J.P. Morgan Aug 2012 – Sep 2013 | London, UK
+•	Real-Time Credit Limit Checking: Designed server-side Java architecture for real-time certainty-of-clearing and credit limit checks on ECN-traded Interest Rate and Credit Derivatives.
+•	Protocol Integration: Integrated ION MarketView, TradeWeb, and Triana clearing hubs using a mix of FIX, FpML, and low- latency JMS messaging.
+
+Solace Systems (Permanent)
+Oct 10 – Mar 12		 								
+London
+Technical Consultant (Middleware Messaging)		
+	Analysis, Design & Architecture of Real-Time solutions for Financial Trading organizations, combining Low Latency & Guaranteed messaging, CEP/ESP & EDA/SEDA.
+	Leading POC & prototype implementations (eg. FX price distribution & algo trading) 
+	Comparative evaluations: 29West LBM/UME, Tibco Rendezvous/EMS
+
+•	Architected hardware/software messaging topologies for FX algorithmic trading and price distribution, comparing Solace hardware appliances against 29West and Tibco EMS.
+
+Swiss Re – (Contract)
+Apr 10 –  Oct 10      Middle Office Risk Reporting (Credit, Market, Liquidity) 		
+London
+Senior Developer / Technical Architect						
+	Re-architecture of Risk Reporting application (Java SWT UI/Server-side Java/Sybase) to address Non-Functional limitations (server-side performance, scalability, availability, resilience). 
+	Specified future state design/architecture, and ‘agile-based’ (SCRUM) implementation approach.
+	Implementation using GigaSpaces (SEDA processing) and EHCache (distributed data caching).
+
+•	Re-architected risk reporting engines using GigaSpaces (SEDA processing) and EHCache to overcome server-side scaling bottlenecks for Credit, Market, and Liquidity risk calculations.
+
+Standard Bank CIB-I – (Contract)
+Jun 09 –  Jan 10      Middleware Messaging (Architecture & Integration) 		
+London
+Technical Architect / Project Lead							
+	Architecture, Design and Implementation of a strategic Messaging Framework (API, Tools & Transports) to provide real-time messaging for streamlining Front-to-Back business processing.
+	Design and code reviews of Enterprise Messaging Bus (API's, tools & deployment model).
+
+Macquarie Securities Limited –  (Contract)
+Oct 07 – Sept 08 	Equity Derivatives (Prime Brokerage) IT 			
+London
+Senior Developer / Technical Architect						
+	Credit Risk team: developed Margining & Risk Valuation integration functionality for Equity Derivatives: Equity swaps, Variance swaps, Portfolio swaps; OTC options; P-notes. 
+
+RBS GBM (Contract)
+July 06 –  Sept 07	Structured Credit  Derivatives IT  				
+London
+Senior Developer 									
+	Member of Risk and Valuation team developing a Java distributed platform for Credit Derivatives (vanilla & structured products) pricing & reporting. 
+	C++ Quant Library integration into Java framework
+
+HSBC CIBM (Contract)
+Apr 05 –  Apr 06	Structured Interest Rate Derivatives IT			
+London
+Senior Developer 									
+	Member of Risk and Valuation team engineering a distributed platform for Interest Rate Exotics pricing, integrating following technologies. 
+	C++ Quant Library integration into Java framework
+	Extensive use of FpML 4.0 for common trade representation (using Liquid XML Object binding).
+
+BP Integrated Supply & Trading (Contract)
+Nov 04 – March 05	Functions – Market Risk  					
+London
+Technical Architect / Team Lead							
+	Member of architecture team designing a new strategic global Market Risk Platform for MonteCarlo based VaR.
+
+UBS Investment Bank  (Permanent)
+January 1998 – October 2004			  					
+London
+IR Derivatives IT - Structured Products (Exotics, some Credit Derivatives)
+Server-Side Infrastructure – Technical Team Lead				
+	Managed a team of 7-8 developers, including recruiting and mentoring Graduate team members.
+	Architecture & Design of (computational) GRID platform using Data Synapse LiveCluster 3.x for risk & valuation of IR Derivatives trade portfolios.
+	Messaging Middleware: TPOS (in-house store & forward), IBM MQ, WebMethods Enterprise, Tibco Rendezvous/EMS
