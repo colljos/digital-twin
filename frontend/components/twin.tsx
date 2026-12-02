@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect } from 'react';
 import { Send, Bot, User } from 'lucide-react';
+import ReactMarkdown from 'react-markdown';
 
 interface Message {
     id: string;
@@ -126,7 +127,7 @@ export default function Twin() {
                         ) : (
                             <Bot className="w-12 h-12 mx-auto mb-3 text-gray-400" />
                         )}
-                        <p>Hello! I&apos;m Jose Coll's Digital Twin.</p>
+                        <p>Hello! I&apos;m Jose Coll&apos;s Digital Twin.</p>
                         <p className="text-sm mt-2">Ask anything about my professional work experience!</p>
                     </div>
                 )}
@@ -161,7 +162,31 @@ export default function Twin() {
                                     : 'bg-white border border-gray-200 text-gray-800'
                             }`}
                         >
-                            <p className="whitespace-pre-wrap">{message.content}</p>
+                            {message.role === 'assistant' ? (
+                                <div className="space-y-3 break-words">
+                                    <ReactMarkdown
+                                        components={{
+                                            h1: ({ children }) => <h1 className="text-lg font-semibold">{children}</h1>,
+                                            h2: ({ children }) => <h2 className="text-base font-semibold">{children}</h2>,
+                                            h3: ({ children }) => <h3 className="text-sm font-semibold">{children}</h3>,
+                                            p: ({ children }) => <p className="leading-relaxed">{children}</p>,
+                                            ul: ({ children }) => <ul className="list-disc space-y-1 pl-5">{children}</ul>,
+                                            ol: ({ children }) => <ol className="list-decimal space-y-1 pl-5">{children}</ol>,
+                                            li: ({ children }) => <li className="pl-1">{children}</li>,
+                                            strong: ({ children }) => <strong className="font-semibold">{children}</strong>,
+                                            a: ({ children, href }) => (
+                                                <a className="text-blue-700 underline" href={href}>
+                                                    {children}
+                                                </a>
+                                            ),
+                                        }}
+                                    >
+                                        {message.content}
+                                    </ReactMarkdown>
+                                </div>
+                            ) : (
+                                <p className="whitespace-pre-wrap">{message.content}</p>
+                            )}
                             <p
                                 className={`text-xs mt-1 ${
                                     message.role === 'user' ? 'text-slate-300' : 'text-gray-500'
