@@ -1,5 +1,38 @@
 # Captstone projects
 
+## AI Engineer Core Track: The Price is Right
+
+Completed July 2026
+
+### Description
+An ecommerce application that accurately predicts prices of unseen products.
+
+An autonomous agentic AI framework that:
+- watches for deals being published online
+- estimates the price of the product
+- sends a push notification when it finds great opportunities
+
+Seven agents collaborate using:
+- GPT-5 model to identify deals from an RSS feed
+- Custom fine-tuned model to estimate prices
+- a Frontier Model with a massive RAG database
+
+## AI Engineer Agentic Track: Autonomous Traders
+
+Completed July 2026
+
+### Description
+An equity trading simulation with four Traders and a Researcher, powered by a team of MCP servers and their tools and resources:
+
+1. Custom-made Accounts server, written by our engineering team
+2. Push notifications, to alert us when something happens
+3. Market data, for live or simulated share prices
+4. Fetch, to read a web page through a local headless browser
+5. Tavily, for web search
+6. Memory, a knowledge graph the researcher writes to and reads back
+
+Plus resources to read each trader's account and their investment strategy.
+
 ## AI Engineer Production Track: Alex (Agentic Learning Equities eXplainer)
 
 Completed December 2026
@@ -198,3 +231,100 @@ Aurora Serverless v2 costs approximately:
 
 ### References
 Context Engineeering: https://www.philschmid.de/context-engineering
+
+# Other projects
+
+## AI Engineer Core Track
+
+Completed July 2026
+
+### AI-powered Brochure Generator
+AI-powered brochure generator that scrapes and navigates company websites intelligently.
+
+### Multi-modal Customer Support agent
+Built a Multi-modal customer support agent for an airline with UI and function-calling.
+Interacts with text, sound and images.
+
+### Meeting minutes scribe
+Developed a Tool that creates meeting minutes and action items from audio using both open- and closed-source models.
+
+### AI Knowledge Worker
+Built an AI knowledge-worker using RAG to become an expert on all company-related matters.
+
+### AI Programmer
+Used LLMs to generate code and build a product that translates code from Python to C++, achieving performance improvements of over 60,000 times.
+
+## AI Engineer Agentic Track
+
+Completed July 2026
+
+### Career Digital Twin
+Built and deployed an Agent to represent my professional skills and experience to potential future employers.
+
+### SDR Agent
+An instant business application: create Sales Representative that craft and send professional emails.
+
+### Deep Research
+A team of agents that carry out extensive research on a topic of choice.
+
+### Stock Picker Agent
+Automated tool for searching for investment gems.
+
+#### Technology stack
+- CrewAI
+
+### Engineering team
+Built a 4-agent engineering team to manage, build, and test software applications.
+
+#### Technology stack
+- CrewAI
+- Coder Agents in Docker
+
+### Custom tailored version of OpenAI's Operator Agent
+Works as a sidekick inside own browser.
+
+#### Technology stack
+- LangGraph
+
+### Agent Creator
+An agent that builds and launches new Agents
+
+#### Technology stack
+- AutoGen
+
+## AI Engineer Production Track
+
+Completed December 2026
+
+### Business Ideas Generator
+A full-fledged SaaS application with payment processing and subscription management built-in. 
+- Has a modern React frontend built with Next.js (using Pages Router for stability)
+- Uses TypeScript for type safety
+- Connects to a FastAPI backend
+- Streams AI responses in real-time
+- Renders beautiful Markdown content
+- Deploys seamlessly to production
+- Requires a paid subscription to access the idea generator
+- Shows a beautiful pricing table to non-subscribers
+- Handles payment processing through Clerk Billing
+- Manages subscription status automatically
+- Provides a user menu with billing management options
+
+### Healthcare SaaS App
+A healthcare consultation assistant that helps doctors generate patient summaries, action items, and patient-friendly emails from their visit notes.
+
+- Takes doctor's consultation notes as input
+- Generates professional summaries for medical records
+- Creates actionable next steps for the doctor
+- Drafts patient-friendly email communications
+- Uses structured forms with date pickers
+- Streams AI-generated content in real-time
+
+### Digital Twin Mk 2
+A conversational AI that represents you (or anyone you choose) and can interact with visitors on your behalf. 
+
+- **Next.js App Router** vs Pages Router architecture
+- **Building a chat interface** with React and Tailwind CSS
+- **Creating a FastAPI backend** for AI conversations
+- **Understanding stateless AI** and why memory matters
+- **Implementing file-based memory** for conversation persistence
