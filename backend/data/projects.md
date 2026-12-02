@@ -1,6 +1,8 @@
 # Captstone projects
 
-## Project 1: Alex (Agentic Learning Equities eXplainer)
+## AI Engineer Production Track: Alex (Agentic Learning Equities eXplainer)
+
+Completed December 2026
 
 ### Description
 Alex is an AI-powered personal financial planner that will help users manage their investment portfolios and plan for retirement. 

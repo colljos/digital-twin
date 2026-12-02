@@ -24,3 +24,6 @@ with open("./data/facts.json", "r", encoding="utf-8") as f:
 
 with open("./data/cv-detail.txt", "r", encoding="utf-8") as f:
     cvDetail = f.read()
+
+with open("./data/projects.md", "r", encoding="utf-8") as f:
+    projects = f.read()
